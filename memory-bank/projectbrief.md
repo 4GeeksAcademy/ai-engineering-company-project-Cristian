@@ -2,11 +2,11 @@
 
 ## Empresa
 
-**Nexova Solutions** es una consultora de recursos humanos y selección de talento fundada en 2011, con sede en Valencia (España) y oficina de expansión en Miami (EE. UU.). Cuenta con 120 empleados y factura aproximadamente 8 millones de dólares al año.
+**NEXONOVA Solutions** es una consultora de recursos humanos y selección de talento fundada en 2011, con sede en Valencia (España) y oficina de expansión en Miami (EE. UU.). Cuenta con 120 empleados y factura aproximadamente 8 millones de dólares al año.
 
 ## Problema principal
 
-Nexova tiene reputación, experiencia y una red de candidatos y clientes consolidados, pero opera con procesos manuales y sistemas desconectados. Esto provoca:
+NEXONOVA tiene reputación, experiencia y una red de candidatos y clientes consolidados, pero opera con procesos manuales y sistemas desconectados. Esto provoca:
 
 - Mayor trabajo operativo y menor capacidad de respuesta.
 - Falta de visibilidad en tiempo real sobre candidatos, tickets, ventas y formación.
@@ -16,7 +16,7 @@ Nexova tiene reputación, experiencia y una red de candidatos y clientes consoli
 
 ## Objetivo del proyecto
 
-Construir sistemas, automatizaciones y herramientas inteligentes que permitan a Nexova hacer mejor y a mayor escala su actividad principal: selección de talento, formación corporativa, soporte externalizado, ventas, RR. HH., marketing y dirección.
+Construir sistemas, automatizaciones y herramientas inteligentes que permitan a NEXONOVA hacer mejor y a mayor escala su actividad principal: selección de talento, formación corporativa, soporte externalizado, ventas, RR. HH., marketing y dirección.
 
 La IA debe formar parte central de los casos de uso, especialmente en:
 
@@ -109,4 +109,4 @@ La IA debe formar parte central de los casos de uso, especialmente en:
 - Conectar fuentes de datos actualmente aisladas.
 - Entregar recomendaciones y respuestas explicables.
 - Respetar privacidad, seguridad y trazabilidad en datos de empleados y candidatos.
-- Facilitar que Nexova pueda escalar sus servicios sin aumentar proporcionalmente los procesos manuales.
+- Facilitar que NEXONOVA pueda escalar sus servicios sin aumentar proporcionalmente los procesos manuales.

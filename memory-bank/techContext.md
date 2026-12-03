@@ -4,12 +4,13 @@
 
 El proyecto es un monorepo iniciado como plantilla transversal de 4Geeks Academy. Actualmente proporciona la estructura base y documentación de carpetas, pero no contiene aplicaciones ejecutables ni un gestor de tareas global configurado.
 
-El contexto asignado a este proyecto es Nexova. `CONTEXT.md` continúa siendo el placeholder de la plantilla y debe sustituirse o mantener sincronizado con la información de `BRIEFING.md` y este memory-bank.
+El contexto asignado a este proyecto es NEXONOVA. `CONTEXT.md` continúa siendo el placeholder de la plantilla y debe sustituirse o mantener sincronizado con la información de `BRIEFING.md` y este memory-bank.
 
 ## Organización técnica
 
-- `uis/`: aplicaciones web y otros productos con interfaz.
-- `services/`: backend FastAPI centralizado y trabajadores.
+- `./uis/website`: web pública de NEXONOVA.
+- `./uis/backoffice`: aplicación interna para operaciones de NEXONOVA.
+- `./services`: APIs y backend centralizado (FastAPI como referencia del proyecto), con workers separados solo cuando estén justificados.
 - `data/`: datos crudos, pipelines, datos procesados y evaluaciones.
 - `agents/`: agentes autónomos o semiautomáticos.
 - `skills/`: capacidades reutilizables de agentes.
@@ -21,6 +22,8 @@ El contexto asignado a este proyecto es Nexova. `CONTEXT.md` continúa siendo el
 - `infra/`: Docker, despliegue y configuración de infraestructura.
 - `scripts/`: automatizaciones pequeñas.
 - `internal/`: herramientas internas con mayor estructura.
+
+Las rutas `uis/website` y `uis/backoffice` son destinos arquitectónicos documentados; sus carpetas de aplicación no existen todavía en el repositorio. No crear aplicaciones ni estructuras paralelas sin una tarea autorizada. Los README de `uis/` documentan estos destinos mientras no existan README específicos de cada aplicación.
 
 ## Stack tecnológico esperado
 

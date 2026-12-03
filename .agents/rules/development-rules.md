@@ -1,21 +1,40 @@
 # Development Rules
 
-## Alcance
+## Objetivo
 
-Estas reglas aplican a todo el desarrollo del proyecto Nexova dentro de este monorepo.
+Mantener los cambios del monorepo NEXONOVA dentro del alcance autorizado y coherentes con su arquitectura, documentación, privacidad y convenciones de desarrollo.
+
+## Alcance de aplicación
+
+Estas reglas aplican a todo el desarrollo del proyecto NEXONOVA dentro de este monorepo.
+
+## Cuándo debe aplicarse
+
+Aplicar estas reglas al iniciar cualquier tarea, al modificar documentación o archivos del proyecto, al ejecutar comprobaciones y antes de preparar cada commit.
+
+## Comportamiento obligatorio del agente
+
+- Leer `BRIEFING.md`, los documentos aplicables de `memory-bank/`, este archivo y los README de las áreas afectadas antes de tomar decisiones o editar.
+- Identificar el alcance autorizado y revisar el estado de Git antes de cambiar archivos; no modificar archivos ajenos a la tarea.
+- Seguir los pasos previos a cada commit definidos en `AGENTS.md`; no crear commits sin autorización explícita.
+- Ejecutar únicamente comprobaciones existentes y pertinentes. Informar los resultados observados y marcar como pendientes las comprobaciones que no puedan ejecutarse.
+- No instalar dependencias, ni cambiar configuraciones, manifiestos, archivos de entorno o decisiones técnicas sin autorización explícita.
+- No añadir, eliminar, renombrar o mover archivos o carpetas fuera del alcance autorizado.
 
 ## Fuente de verdad
 
 - Usar `BRIEFING.md` como contexto completo de empresa.
-- Mantener `CONTEXT.md` alineado con Nexova.
+- Mantener `CONTEXT.md` alineado con NEXONOVA.
 - Consultar `memory-bank/projectbrief.md` para objetivos y entregables.
 - Consultar `memory-bank/techContext.md` antes de tomar decisiones técnicas.
 - Actualizar `memory-bank/progress.md` al cerrar cambios relevantes o hitos.
 
 ## Organización del monorepo
 
-- Colocar interfaces humanas en `uis/`.
-- Colocar APIs y procesos de servidor en `services/`.
+- Colocar la web pública de NEXONOVA en `./uis/website`.
+- Colocar la aplicación interna de NEXONOVA en `./uis/backoffice`.
+- Colocar APIs y backend en `./services`; mantener allí la lógica de servidor y los workers justificados.
+- No crear estructuras paralelas para webs, backoffice o APIs.
 - Colocar datos crudos, pipelines y evaluaciones en `data/`.
 - Colocar agentes en subcarpetas de `agents/`.
 - Colocar capacidades reutilizables en `skills/`.

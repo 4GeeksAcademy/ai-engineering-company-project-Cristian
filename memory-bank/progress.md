@@ -7,7 +7,7 @@ El repositorio contiene la plantilla base para el proyecto transversal de 4Geeks
 ## Completado
 
 - [x] Repositorio monorepo creado con carpetas principales.
-- [x] Briefing de Nexova disponible en `BRIEFING.md`.
+- [x] Briefing de NEXONOVA disponible en `BRIEFING.md`.
 - [x] Guías de estructura disponibles en los README principales.
 - [x] Carpeta `agents/` preparada para agentes concretos.
 - [x] Carpeta `services/` preparada para servicios backend.
@@ -19,7 +19,7 @@ El repositorio contiene la plantilla base para el proyecto transversal de 4Geeks
 
 ### Fundaciones
 
-- [ ] Reemplazar el placeholder `CONTEXT.md` por el contexto consolidado de Nexova.
+- [ ] Reemplazar el placeholder `CONTEXT.md` por el contexto consolidado de NEXONOVA.
 - [ ] Definir stack concreto de backend, frontend y datos.
 - [ ] Configurar Docker Compose local.
 - [ ] Crear contratos y modelos compartidos.
@@ -50,7 +50,7 @@ El repositorio contiene la plantilla base para el proyecto transversal de 4Geeks
 
 Establecer las fundaciones técnicas del monorepo y el contexto de dominio:
 
-1. Consolidar el contexto de Nexova en `CONTEXT.md`.
+1. Consolidar el contexto de NEXONOVA en `CONTEXT.md`.
 2. Definir arquitectura inicial y modelos compartidos.
 3. Configurar el backend FastAPI y la infraestructura local.
 4. Crear el primer pipeline de datos y tablero operativo.
