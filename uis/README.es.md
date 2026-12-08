@@ -4,8 +4,10 @@ Esta carpeta contiene **todos los proyectos con interfaz de usuario** para el pr
 
 Los dos proyectos principales que se almacenan aquí son:
 
-- **`website`** — la presencia web pública de la compañía.
-- **`backoffice`** — la aplicación interna de administración. Es el lugar ideal para desarrollar múltiples soluciones dentro de un mismo proyecto: autenticación, gestión de personas, gestión de operaciones, comunicación interna y otras capacidades de back-office.
+- **`./uis/website`** — la web pública de Nexova.
+- **`./uis/backoffice`** — la aplicación interna de Nexova para personas, operaciones y comunicación interna.
+
+Estas son las ubicaciones canónicas, no aplicaciones de primer nivel separadas. Los directorios de las aplicaciones todavía no existen; este README documenta sus responsabilidades previstas sin crear carpetas de aplicaciones. Añade un README específico de cada aplicación solo como parte de una tarea autorizada que cree la aplicación correspondiente.
 
 Organiza `uis/` por **distintas áreas de la compañía** — cada subcarpeta agrupa un ámbito diferente (por ejemplo, web pública frente a operaciones internas) e incluye su propia documentación técnica y funcional.
 
