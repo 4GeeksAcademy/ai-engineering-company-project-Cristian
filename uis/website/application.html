@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1f3a">
+    <meta
+      name="description"
+      content="Comparte tu perfil profesional con NEXONOVA y participa en nuestros procesos de selección."
+    >
+    <title>Formulario de candidatura | NEXONOVA Solutions</title>
+    <meta property="og:title" content="Formulario de candidatura | NEXONOVA Solutions">
+    <meta property="og:description" content="Comparte tu perfil profesional con NEXONOVA y participa en nuestros procesos de selección.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Formulario de candidatura | NEXONOVA Solutions">
+    <meta name="twitter:description" content="Comparte tu perfil profesional con NEXONOVA y participa en nuestros procesos de selección.">
+    <link rel="stylesheet" href="tailwind.css">
+    <script src="validation.js" defer></script>
+    <style>
+      :focus-visible {
+        outline: 2px solid #0b1f3a;
+        outline-offset: 2px;
+        box-shadow: 0 0 0 6px #fff;
+      }
+
+      input[aria-invalid="true"],
+      select[aria-invalid="true"],
+      textarea[aria-invalid="true"] {
+        border-color: #b42318;
+        box-shadow: 0 0 0 1px #b42318;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-slate-50 text-slate-800 antialiased">
+    <a
+      class="sr-only z-50 rounded bg-white px-4 py-3 text-[#0b1f3a] focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+      href="#contenido"
+    >
+      Saltar al formulario
+    </a>
+
+    <header class="bg-[#0b1f3a] text-white">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8 lg:px-10">
+        <a class="inline-flex items-center gap-3" href="index.html" aria-label="NEXONOVA Solutions, volver a la página principal">
+          <span class="grid h-10 w-10 place-items-center rounded-sm border border-[#d6ad61] text-sm font-bold tracking-tight text-[#e7c77f]" aria-hidden="true">N</span>
+          <span class="leading-tight">
+            <span class="block text-lg font-semibold tracking-[0.12em]">NEXONOVA</span>
+            <span class="block text-[0.62rem] uppercase tracking-[0.24em] text-slate-300">Solutions</span>
+          </span>
+        </a>
+        <a class="inline-flex min-h-11 items-center gap-2 rounded-sm border border-white/35 px-4 py-2 text-sm font-medium text-white transition-colors hover:border-[#e7c77f] hover:text-[#e7c77f]" href="index.html">
+          <span aria-hidden="true">←</span>
+          Volver a la landing
+        </a>
+      </div>
+    </header>
+
+    <main id="contenido" class="mx-auto max-w-4xl px-5 py-10 sm:px-8 sm:py-14 lg:py-16">
+      <div class="mb-9">
+        <p class="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#806020]">Talento NEXONOVA</p>
+        <h1 class="text-3xl font-semibold tracking-tight text-[#0b1f3a] sm:text-4xl">Comparte tu perfil con nosotros</h1>
+        <p class="mt-4 max-w-2xl leading-7 text-slate-600">
+          Cuéntanos un poco sobre ti y tu experiencia para que podamos tenerte en cuenta en nuestros procesos de selección.
+          Los campos marcados con <span class="font-semibold text-red-700" aria-hidden="true">*</span>
+          <span class="sr-only">asterisco</span> son obligatorios.
+        </p>
+      </div>
+
+      <div class="mb-8 border-l-4 border-[#d6ad61] bg-[#f7f1e5] px-5 py-4 text-sm leading-6 text-[#3d3422]" role="note">
+        <p class="font-semibold">Formulario de demostración</p>
+        <p class="mt-1">La información se valida únicamente en tu navegador. No se envía a ningún servidor ni se almacena.</p>
+      </div>
+
+      <form id="application-form" class="space-y-7" novalidate>
+        <div
+          id="form-status"
+          class="hidden rounded-sm border px-4 py-3 text-sm font-medium"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+        ></div>
+
+        <fieldset class="rounded-sm border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
+          <legend class="px-2 text-xl font-semibold text-[#0b1f3a]">Datos personales</legend>
+          <div class="grid gap-x-6 gap-y-5 sm:grid-cols-2">
+            <div>
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="first-name">Nombre <span class="text-red-700" aria-hidden="true">*</span><span class="sr-only"> obligatorio</span></label>
+              <input class="min-h-12 w-full rounded-sm border border-slate-300 px-3 py-2 text-base outline-none transition focus:border-[#806020]" id="first-name" name="firstName" type="text" autocomplete="given-name" required aria-describedby="first-name-error">
+              <p class="mt-1 hidden text-sm text-red-800" id="first-name-error"></p>
+            </div>
+            <div>
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="last-name">Apellidos <span class="text-red-700" aria-hidden="true">*</span><span class="sr-only"> obligatorio</span></label>
+              <input class="min-h-12 w-full rounded-sm border border-slate-300 px-3 py-2 text-base outline-none transition focus:border-[#806020]" id="last-name" name="lastName" type="text" autocomplete="family-name" required aria-describedby="last-name-error">
+              <p class="mt-1 hidden text-sm text-red-800" id="last-name-error"></p>
+            </div>
+            <div>
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="email">Correo electrónico <span class="text-red-700" aria-hidden="true">*</span><span class="sr-only"> obligatorio</span></label>
+              <input class="min-h-12 w-full rounded-sm border border-slate-300 px-3 py-2 text-base outline-none transition focus:border-[#806020]" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="mt-1 hidden text-sm text-red-800" id="email-error"></p>
+            </div>
+            <div>
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="phone">Teléfono <span class="text-red-700" aria-hidden="true">*</span><span class="sr-only"> obligatorio</span></label>
+              <input class="min-h-12 w-full rounded-sm border border-slate-300 px-3 py-2 text-base outline-none transition focus:border-[#806020]" id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-error">
+              <p class="mt-1 hidden text-sm text-red-800" id="phone-error"></p>
+            </div>
+            <div>
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="city">Ciudad <span class="text-red-700" aria-hidden="true">*</span><span class="sr-only"> obligatorio</span></label>
+              <input class="min-h-12 w-full rounded-sm border border-slate-300 px-3 py-2 text-base outline-none transition focus:border-[#806020]" id="city" name="city" type="text" autocomplete="address-level2" required aria-describedby="city-error">
+              <p class="mt-1 hidden text-sm text-red-800" id="city-error"></p>
+            </div>
+            <div>
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="country">País <span class="text-red-700" aria-hidden="true">*</span><span class="sr-only"> obligatorio</span></label>
+              <input class="min-h-12 w-full rounded-sm border border-slate-300 px-3 py-2 text-base outline-none transition focus:border-[#806020]" id="country" name="country" type="text" autocomplete="country-name" required aria-describedby="country-error">
+              <p class="mt-1 hidden text-sm text-red-800" id="country-error"></p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="rounded-sm border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
+          <legend class="px-2 text-xl font-semibold text-[#0b1f3a]">Perfil profesional</legend>
+          <div class="grid gap-x-6 gap-y-5 sm:grid-cols-2">
+            <div class="sm:col-span-2">
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="position">Puesto al que deseas optar <span class="text-red-700" aria-hidden="true">*</span><span class="sr-only"> obligatorio</span></label>
+              <input class="min-h-12 w-full rounded-sm border border-slate-300 px-3 py-2 text-base outline-none transition focus:border-[#806020]" id="position" name="position" type="text" required aria-describedby="position-error">
+              <p class="mt-1 hidden text-sm text-red-800" id="position-error"></p>
+            </div>
+            <div>
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="professional-area">Área profesional</label>
+              <select class="min-h-12 w-full rounded-sm border border-slate-300 bg-white px-3 py-2 text-base outline-none transition focus:border-[#806020]" id="professional-area" name="professionalArea">
+                <option value="">Selecciona un área (opcional)</option>
+                <option value="headhunting">Headhunting</option>
+                <option value="customer-support">Atención al cliente/Outsourcing</option>
+                <option value="corporate-training">Formación corporativa</option>
+                <option value="other">Otros</option>
+              </select>
+            </div>
+            <div>
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="experience">Años de experiencia</label>
+              <input class="min-h-12 w-full rounded-sm border border-slate-300 px-3 py-2 text-base outline-none transition focus:border-[#806020]" id="experience" name="experienceYears" type="number" min="0" step="any" inputmode="decimal" aria-describedby="experience-help experience-error">
+              <p class="mt-1 text-sm text-slate-500" id="experience-help">Campo opcional.</p>
+              <p class="mt-1 hidden text-sm text-red-800" id="experience-error"></p>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="employment-status">Situación laboral actual</label>
+              <input class="min-h-12 w-full rounded-sm border border-slate-300 px-3 py-2 text-base outline-none transition focus:border-[#806020]" id="employment-status" name="employmentStatus" type="text">
+            </div>
+            <div class="sm:col-span-2">
+              <label class="mb-2 block text-sm font-medium text-slate-800" for="professional-introduction">Breve presentación profesional</label>
+              <textarea class="w-full rounded-sm border border-slate-300 px-3 py-3 text-base outline-none transition focus:border-[#806020]" id="professional-introduction" name="professionalIntroduction" rows="5"></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="rounded-sm border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
+          <legend class="px-2 text-xl font-semibold text-[#0b1f3a]">Documentación</legend>
+          <div>
+            <label class="mb-2 block text-sm font-medium text-slate-800" for="cv">Currículum en PDF <span class="text-red-700" aria-hidden="true">*</span><span class="sr-only"> obligatorio</span></label>
+            <input class="block min-h-12 w-full cursor-pointer rounded-sm border border-slate-300 bg-white text-sm text-slate-700 file:mr-4 file:min-h-12 file:border-0 file:bg-[#0b1f3a] file:px-4 file:font-semibold file:text-white hover:file:bg-[#17365f]" id="cv" name="cv" type="file" accept=".pdf,application/pdf" required aria-describedby="cv-help cv-error">
+            <p class="mt-2 text-sm leading-6 text-slate-500" id="cv-help">Adjunta un archivo PDF de hasta 5.000.000 bytes (5 MB).</p>
+            <p class="mt-1 hidden text-sm text-red-800" id="cv-error"></p>
+          </div>
+        </fieldset>
+
+        <fieldset class="rounded-sm border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
+          <legend class="px-2 text-xl font-semibold text-[#0b1f3a]">Privacidad</legend>
+          <div id="privacy-pending" class="mb-5 rounded-sm border border-amber-300 bg-amber-50 px-4 py-3 text-sm leading-6 text-amber-950">
+            La política de privacidad oficial aún no está disponible en este prototipo. Su publicación y el enlace correspondiente están pendientes.
+            No se afirma que exista una política publicada.
+          </div>
+          <div>
+            <div class="flex items-start gap-3">
+              <input class="mt-1 h-5 w-5 shrink-0 accent-[#0b1f3a]" id="privacy-consent" name="privacyConsent" type="checkbox" required aria-describedby="privacy-help privacy-consent-error">
+              <label class="text-sm leading-6 text-slate-700" for="privacy-consent">
+                Acepto la <a class="font-semibold text-[#17365f] underline decoration-[#d6ad61] underline-offset-2 hover:text-[#806020]" href="#privacy-pending">política de privacidad (enlace pendiente)</a>.
+                <span class="text-red-700" aria-hidden="true">*</span><span class="sr-only"> obligatorio</span>
+              </label>
+            </div>
+            <p class="mt-2 text-sm leading-6 text-slate-500" id="privacy-help">Este formulario es una demostración y no envía ni guarda tus datos.</p>
+            <p class="mt-1 hidden text-sm text-red-800" id="privacy-consent-error"></p>
+          </div>
+        </fieldset>
+
+        <div class="flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
+          <button class="inline-flex min-h-12 items-center justify-center rounded-sm border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-700 transition-colors hover:bg-slate-100" type="reset">
+            Limpiar formulario
+          </button>
+          <button class="inline-flex min-h-12 items-center justify-center rounded-sm bg-[#0b1f3a] px-7 py-3 font-semibold text-white transition-colors hover:bg-[#17365f]" type="submit">
+            Validar candidatura
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white">
+      <div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-6 text-sm text-slate-500 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10">
+        <p>NEXONOVA Solutions · Valencia, España · Miami, Estados Unidos</p>
+        <a class="w-fit font-medium text-[#0b1f3a] underline decoration-[#d6ad61] underline-offset-4 hover:text-[#806020]" href="index.html">Volver a la página principal</a>
+      </div>
+    </footer>
+
+  </body>
+</html>
